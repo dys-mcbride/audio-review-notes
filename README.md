@@ -26,3 +26,12 @@ Background noise should not overpower the speaker or make the audio hard to foll
 
 ### Volume Consistency
 The audio should not be too quiet, too loud, or suddenly change volume in a way that distract
+
+### Transcript Accuracy
+The written transcript should match the spoken words as closely as possible.
+
+### Tone and Naturalness
+The speaker should sound natural, not robotic, distorted, or overly edited.
+
+### Feedback Example
+The audio is mostly clear, but there is light background noise behind the speaker. The transcript matches the speech well, and the volume stays steady throughout the clip.
